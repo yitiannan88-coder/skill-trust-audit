@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skill-trust-audit"
+version = "0.1.0"
+description = "Chinese-first, local-only trust auditor for AI agent skill bundles"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "yitiannan88-coder" }]
+keywords = ["agent-skills", "security", "audit", "prompt-injection", "supply-chain"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+
+[project.scripts]
+skill-trust-audit = "skill_trust_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
